@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso a Tienda Online</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-image: url("fondo.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+
+    .login{
+        background: rgba(255,255,255,0.85);
+        backdrop-filter: blur(6px);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        width: 320px;
+        text-align: center;
+    }
+
+    h2{
+        color: #333;
+    }
+
+    input{
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button{
+        width: 95%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    button:hover{
+        background: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<div class="login">
+    <h2>🏇 Tienda Online</h2>
+
+    <input type="text" id="usuario" placeholder="Usuario">
+
+    <input type="password" id="password" placeholder="Contraseña">
+
+    <button onclick="validar()">Ingresar</button>
+</div>
+
+<script>
+function validar(){
+
+    let usuario = document.getElementById("usuario").value;
+    let password = document.getElementById("password").value;
+
+    // Usuario y contraseña válidos
+    const usuarioCorrecto = "admin";
+    const passwordCorrecta = "12345";
+
+    if(usuario === usuarioCorrecto && password === passwordCorrecta){
+        window.location.href = "pagina/Compras.html";
+    }else{
+        alert("Usuario o contraseña incorrectos.");
+    }
+}
+</script>
+
+</body>
+</html>

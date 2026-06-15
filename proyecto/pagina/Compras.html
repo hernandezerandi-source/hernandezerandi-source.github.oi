@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Online</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        text-align: center;
+    }
+
+    header{
+        background: #28a745;
+        color: white;
+        padding: 20px;
+    }
+
+    .productos{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .producto{
+        background: white;
+        width: 250px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,.2);
+        padding: 15px;
+    }
+
+    .producto img{
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    button{
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background: #1e7e34;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Bienvenido a la Tienda de Umapeluches</h1>
+</header>
+
+<div class="productos">
+
+    <div class="producto">
+        <img src="Mambo.jpg" alt="Producto">
+        <h3>Umapeluche Mambo</h3>
+        <p>$750 MXN</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="Satono.jpg" alt="Producto">
+        <h3>Umapeluche Satono diamond y Agnes tachyon</h3>
+        <p>$1200 MXN</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="Rice.jpg" alt="Producto">
+        <h3>Umapeluche Rice Shower</h3>
+        <p>$1000 MXN</p>
+        <button>Comprar</button>
+    </div>
+
+</div>
+
+</body>
+</html>
